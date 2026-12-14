@@ -1,0 +1,1619 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boss Kebabs | Menu - Fresh Kebabs, HSP & Platters</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48dGV4dCB5PSIuOWVtIiBmb250LXNpemU9IjkwIj7wn6WZPC90ZXh0Pjwvc3ZnPg==">
+
+    <!-- PWA App Settings -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#212529" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Boss Kebabs" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    
+    <!-- Google Search & Local SEO -->
+    <meta name="description" content="Boss Kebabs at Butler Central serves freshly carved kebabs, loaded meatboxes, wood-fired style pizzas, pide, burgers & handmade gozleme. Call (08) 9506 4407 to order." />
+    <meta name="keywords" content="Boss Kebabs, kebabs Butler, HSP Butler, meatbox Butler WA, pizza Butler Central, pide, gozleme, halal takeaway Butler 6036" />
+    <meta name="author" content="Boss Kebabs" />
+    <link rel="canonical" href="https://neilwhart.github.io/Boss-Kebabs/" />
+
+    <!-- Social Media & Messaging Link Previews (Facebook, WhatsApp, iMessage) -->
+    <meta property="og:title" content="Boss Kebabs Butler | Freshly Carved, Hot Off the Grill" />
+    <meta property="og:description" content="Authentic Kebabs, Loaded Meatboxes, Wood-Fired Style Pizzas, Pide & Handmade Gozleme at Butler Central. Rated 4.6/5!" />
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:url" content="https://neilwhart.github.io/Boss-Kebabs/" />
+    <meta property="og:locale" content="en_AU" />
+
+    <!-- Local Business Schema for Google Maps & Rich Search Results -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Boss Kebabs",
+      "description": "Authentic Kebabs, Loaded Meatboxes, Wood-Fired Style Pizzas, Pide & Handmade Gozleme in Butler Central.",
+      "servesCuisine": ["Turkish", "Kebab", "Pizza", "Halal", "Fast Food"],
+      "priceRange": "$$",
+      "url": "https://neilwhart.github.io/Boss-Kebabs/",
+      "telephone": "+61895064407",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop T20/91 Exmouth Dr, Butler Central",
+        "addressLocality": "Butler",
+        "addressRegion": "WA",
+        "postalCode": "6036",
+        "addressCountry": "AU"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Sunday"],
+          "opens": "10:30",
+          "closes": "21:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Thursday",
+          "opens": "10:30",
+          "closes": "23:59"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "10:30",
+          "closes": "01:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.6",
+        "reviewCount": "5000"
+      }
+    }
+    </script>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-uppercase" href="index.html"
+          >🥙 Boss Kebabs</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a
+                class="btn btn-warning text-dark fw-bold ms-lg-3 mt-2 mt-lg-0"
+                href="tel:0895064407"
+              >
+                📞 (08) 9506 4407
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Featured Deals Banner -->
+    <section id="deals" class="bg-warning py-4">
+      <div class="container">
+        <div class="row g-3 text-center">
+          <div class="col-md-4">
+            <div class="bg-dark text-white p-3 rounded h-100">
+              <span class="badge bg-danger mb-1">FAMILY DEAL</span>
+              <h5 class="fw-bold mb-1">
+                2 Large Pizzas + Garlic Bread + Large Chips + 1.25L Drink
+              </h5>
+              <p class="fs-4 fw-bold text-warning mb-0">$58.00</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="bg-dark text-white p-3 rounded h-100">
+              <span class="badge bg-warning text-dark mb-1"
+                >EVERYDAY SPECIAL</span
+              >
+              <h5 class="fw-bold mb-1">2 Large Pizzas</h5>
+              <p class="fs-4 fw-bold text-warning mb-0">$40.00</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="bg-dark text-white p-3 rounded h-100">
+              <span class="badge bg-warning text-dark mb-1"
+                >EVERYDAY SPECIAL</span
+              >
+              <h5 class="fw-bold mb-1">2 Regular Pizzas</h5>
+              <p class="fs-4 fw-bold text-warning mb-0">$34.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section with Category Tabs -->
+    <section id="menu" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-2">Our Full Menu</h2>
+        <p class="text-center text-muted mb-4">
+          Tap a category below to browse items and prices
+        </p>
+
+        <!-- Category Navigation Pills -->
+        <ul
+          class="nav nav-pills justify-content-center mb-4 gap-2"
+          id="menuTabs"
+          role="tablist"
+        >
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active fw-bold"
+              data-bs-toggle="pill"
+              data-bs-target="#kebabs"
+              type="button"
+            >
+              🥙 Kebabs
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link fw-bold"
+              data-bs-toggle="pill"
+              data-bs-target="#meatbox"
+              type="button"
+            >
+              🍟 Meatbox & Nachos
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link fw-bold"
+              data-bs-toggle="pill"
+              data-bs-target="#meals"
+              type="button"
+            >
+              🍽️ Meals & Combos
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link fw-bold"
+              data-bs-toggle="pill"
+              data-bs-target="#burgers"
+              type="button"
+            >
+              🍔 Burgers
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link fw-bold"
+              data-bs-toggle="pill"
+              data-bs-target="#pizza"
+              type="button"
+            >
+              🍕 Pizza
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link fw-bold"
+              data-bs-toggle="pill"
+              data-bs-target="#pide"
+              type="button"
+            >
+              🥖 Pide
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link fw-bold"
+              data-bs-toggle="pill"
+              data-bs-target="#gozleme"
+              type="button"
+            >
+              🫓 Gozleme
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link fw-bold"
+              data-bs-toggle="pill"
+              data-bs-target="#salads-sides"
+              type="button"
+            >
+              🥗 Salads, Sides & Desserts
+            </button>
+          </li>
+        </ul>
+
+        <!-- Tab Content -->
+        <div class="tab-content">
+          <!-- 1. KEBABS -->
+          <div class="tab-pane fade show active" id="kebabs">
+            <p class="text-center text-muted small mb-3">
+              All kebabs include Salad (Lettuce, Tomato, Onion) & choice of
+              sauce.
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold mb-1">Chicken Kebab</h5>
+                      <small class="text-muted"
+                        >Marinated chicken & fresh salad</small
+                      >
+                    </div>
+                    <span class="fw-bold text-success fs-5">$16.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold mb-1">Doner Kebab</h5>
+                      <small class="text-muted"
+                        >Seasoned lamb/beef doner & salad</small
+                      >
+                    </div>
+                    <span class="fw-bold text-success fs-5">$16.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold mb-1">Mixed Kebab</h5>
+                      <small class="text-muted"
+                        >Chicken, doner meat & fresh salad</small
+                      >
+                    </div>
+                    <span class="fw-bold text-success fs-5">$16.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold mb-1">Steak Kebab</h5>
+                      <small class="text-muted"
+                        >Tender grilled steak & fresh salad</small
+                      >
+                    </div>
+                    <span class="fw-bold text-success fs-5">$19.50</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold mb-1">Meat Only Kebab</h5>
+                      <small class="text-muted"
+                        >Loaded with meat & sauce (no salad)</small
+                      >
+                    </div>
+                    <span class="fw-bold text-success fs-5">$16.50</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold mb-1">Falafel Kebab (V)</h5>
+                      <small class="text-muted"
+                        >Crispy falafel & fresh salad</small
+                      >
+                    </div>
+                    <span class="fw-bold text-success fs-5">$15.50</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold mb-1">Vegetarian Kebab (V)</h5>
+                      <small class="text-muted"
+                        >Fresh salad & choice of sauces</small
+                      >
+                    </div>
+                    <span class="fw-bold text-success fs-5">$15.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold mb-1">Chips Kebab</h5>
+                      <small class="text-muted"
+                        >Hot crispy chips wrapped with sauce</small
+                      >
+                    </div>
+                    <span class="fw-bold text-success fs-5">$15.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="alert alert-light border mt-4 small">
+              <strong>Extras:</strong> Meat, Chicken, Salami
+              <strong>+$4.00</strong> | Egg, Cheese, Fetta, Tabouli, Jalapeño,
+              Olives <strong>+$2.00</strong> | <strong>The Lot</strong> (Egg &
+              Cheese) <strong>+$4.00</strong>
+            </div>
+          </div>
+
+          <!-- 2. MEATBOX & NACHOS -->
+          <div class="tab-pane fade" id="meatbox">
+            <p class="text-center text-muted small mb-3">
+              Meat served over hot crispy chips with your choice of sauces.
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Chicken Meatbox</h5>
+                    <p class="mb-0 text-success fw-bold">
+                      Regular $18.50 • Large $25.00
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Doner Meatbox</h5>
+                    <p class="mb-0 text-success fw-bold">
+                      Regular $18.50 • Large $25.00
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Mixed Meatbox</h5>
+                    <p class="mb-0 text-success fw-bold">
+                      Regular $18.50 • Large $25.00
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Steak Meatbox</h5>
+                    <p class="mb-0 text-success fw-bold">
+                      Regular $22.50 • Large $29.00
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Meatbox (Only Meat)</h5>
+                    <p class="mb-0 text-success fw-bold">
+                      Regular $21.50 • Large $35.00
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Rice Meatbox</h5>
+                    <p class="mb-0 text-success fw-bold">
+                      Regular $17.50 • Large $23.00
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Salsa Nachos</h5>
+                    <p class="mb-0 text-success fw-bold">$15.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Meat Nachos</h5>
+                    <p class="mb-0 text-success fw-bold">$17.50</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="alert alert-light border mt-4 small">
+              <strong>Extras:</strong> Meat, Chicken, Salami
+              <strong>+$4.00</strong> | Egg, Cheese, Fetta, Tabouli, Jalapeño,
+              Olives <strong>+$2.00</strong> | <strong>The Lot</strong> (Egg &
+              Cheese) <strong>+$4.00</strong>
+            </div>
+          </div>
+
+          <!-- 3. MEALS & COMBOS -->
+          <div class="tab-pane fade" id="meals">
+            <p class="text-center text-muted small mb-3">
+              Served with Salad, Bread & Chips OR Salad, Bread & Rice.
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Chicken Meal</h5>
+                    <span class="fw-bold text-success">$22.50</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Doner Meal</h5>
+                    <span class="fw-bold text-success">$22.50</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Mixed Meal</h5>
+                    <span class="fw-bold text-success">$23.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Steak Meal</h5>
+                    <span class="fw-bold text-success">$26.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Falafel Meal (V)</h5>
+                    <span class="fw-bold text-success">$21.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row g-3 mt-3">
+              <div class="col-md-6">
+                <div class="card bg-dark text-white">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold text-warning mb-1">
+                        Small Combo Upgrade
+                      </h5>
+                      <small>Add Small Chips & 375ml Can to any item</small>
+                    </div>
+                    <span class="fs-4 fw-bold text-warning">+$9.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card bg-dark text-white">
+                  <div
+                    class="card-body d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <h5 class="fw-bold text-warning mb-1">
+                        Large Combo Upgrade
+                      </h5>
+                      <small>Add Large Chips & 600ml Bottle to any item</small>
+                    </div>
+                    <span class="fs-4 fw-bold text-warning">+$11.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. BURGERS -->
+          <div class="tab-pane fade" id="burgers">
+            <p class="text-center text-muted small mb-3">
+              All burgers served with fresh Salad (Lettuce, Tomato, Onion).
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-warning">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Boss Burger</h5>
+                      <span class="fw-bold text-success">$19.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >Beef pattie, salami, cheese, egg & salad</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Steak Burger</h5>
+                    <span class="fw-bold text-success">$18.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Beef & Cheese Burger</h5>
+                    <span class="fw-bold text-success">$14.50</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Chicken Burger</h5>
+                    <span class="fw-bold text-success">$14.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Doner Burger</h5>
+                    <span class="fw-bold text-success">$14.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body d-flex justify-content-between">
+                    <h5 class="fw-bold mb-0">Beef Burger</h5>
+                    <span class="fw-bold text-success">$14.00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Falafel Burger (V)</h5>
+                      <span class="fw-bold text-success">$12.00</span>
+                    </div>
+                    <small class="text-muted">Double Pattie: $15.00</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Vegan Burger (VG)</h5>
+                      <span class="fw-bold text-success">$12.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >Vegan pattie • Double Pattie: $15.00</small
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. PIZZA -->
+          <div class="tab-pane fade" id="pizza">
+            <p class="text-center text-muted small mb-3">
+              Mixed Veggies: Onion, Tomato, Capsicum, Mushroom • Garlic Bread:
+              $5.50
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Chef Special</h5>
+                    <p class="small text-muted mb-1">Everything on the bench</p>
+                    <span class="fw-bold text-success"
+                      >Reg $20.00 • Lrg $24.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Boss Pizza</h5>
+                    <p class="small text-muted mb-1">
+                      Chicken, lamb, bacon, pepperoni, mixed veggies & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $19.00 • Lrg $23.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Supreme</h5>
+                    <p class="small text-muted mb-1">
+                      Ham, pepperoni, bacon, mixed veggies & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $19.00 • Lrg $23.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">West Coast</h5>
+                    <p class="small text-muted mb-1">
+                      Ham, pineapple, prawns, chicken & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $19.00 • Lrg $23.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Meat Lovers</h5>
+                    <p class="small text-muted mb-1">
+                      Chicken, pepperoni, bacon & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $22.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Lamb Pizza</h5>
+                    <p class="small text-muted mb-1">
+                      Lamb, mixed veggies & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Chicken Pizza</h5>
+                    <p class="small text-muted mb-1">
+                      Chicken, mixed veggies & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Mexican</h5>
+                    <p class="small text-muted mb-1">
+                      Ham, pepperoni, capsicum, jalapeños & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Pepperoni</h5>
+                    <p class="small text-muted mb-1">Pepperoni & cheese</p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">BBQ Chicken</h5>
+                    <p class="small text-muted mb-1">
+                      BBQ chicken, mixed veggies & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Turkish Salami</h5>
+                    <p class="small text-muted mb-1">
+                      Salami, mixed veggies & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Aussie</h5>
+                    <p class="small text-muted mb-1">
+                      Bacon, fresh tomato & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Garlic Cream Prawns</h5>
+                    <p class="small text-muted mb-1">
+                      Garlic cream prawns, spinach & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Garlic Cream Chicken</h5>
+                    <p class="small text-muted mb-1">
+                      Garlic cream chicken, mixed veggies & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Hot Shot</h5>
+                    <p class="small text-muted mb-1">
+                      Pepperoni, jalapeños, onion, chilli flakes & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Vegetarian (V)</h5>
+                    <p class="small text-muted mb-1">Mixed veggies & cheese</p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Portofino</h5>
+                    <p class="small text-muted mb-1">
+                      Bacon, prawns, mushrooms & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Hawaiian</h5>
+                    <p class="small text-muted mb-1">
+                      Pineapple, bacon & cheese
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Hot Veggie (V)</h5>
+                    <p class="small text-muted mb-1">
+                      Capsicum, tomato, onion, chilli flakes & jalapeños
+                    </p>
+                    <span class="fw-bold text-success"
+                      >Reg $18.00 • Lrg $21.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h5 class="fw-bold">Margherita (V)</h5>
+                    <p class="small text-muted mb-1">Fresh tomato & cheese</p>
+                    <span class="fw-bold text-success"
+                      >Reg $17.00 • Lrg $20.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. PIDE -->
+          <div class="tab-pane fade" id="pide">
+            <p class="text-center text-muted small mb-3">
+              Freshly baked Turkish boat bread • Mixed Veggies: Onion, Tomato,
+              Capsicum
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Boss Special Pide</h5>
+                      <span class="fw-bold text-success">$21.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >Chicken, lamb, mixed veggies & cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">BBQ Chicken & Cheese</h5>
+                      <span class="fw-bold text-success">$20.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >BBQ chicken, mixed veggies & cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Chicken & Fetta</h5>
+                      <span class="fw-bold text-success">$20.00</span>
+                    </div>
+                    <small class="text-muted">Chicken & fetta cheese</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Turkish Salami</h5>
+                      <span class="fw-bold text-success">$20.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >Salami & mixed veggies OR salami, egg & cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Chicken, Cheese & Spinach</h5>
+                      <span class="fw-bold text-success">$20.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >Chicken, cheese & baby spinach</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Kubasi Pide</h5>
+                      <span class="fw-bold text-success">$20.00</span>
+                    </div>
+                    <small class="text-muted">Lamb, veggies & cheese</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Hot Shot Pide</h5>
+                      <span class="fw-bold text-success">$20.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >Salami, mixed veggies, jalapeños, chilli flakes &
+                      cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Cheese Pide (V)</h5>
+                      <span class="fw-bold text-success">$19.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >Mixed veggies & melted cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Spinach & Cheese (V)</h5>
+                      <span class="fw-bold text-success">$19.00</span>
+                    </div>
+                    <small class="text-muted"
+                      >Spinach & mozzarella OR spinach & fetta cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Vegetarian Pide (V)</h5>
+                      <span class="fw-bold text-success">$19.00</span>
+                    </div>
+                    <small class="text-muted">Mixed veggies & cheese</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. GOZLEME -->
+          <div class="tab-pane fade" id="gozleme">
+            <p class="text-center text-muted small mb-3">
+              Mixed Veggies: Onion, Tomato, Capsicum, Mushroom • Extras (Olives,
+              Jalapeños, Fetta, Salami, Meat): +$2.00
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Boss Special Gozleme</h5>
+                      <span class="fw-bold text-success">$19.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Chicken, lamb, spinach or veggies & fetta cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Chicken Gozleme</h5>
+                      <span class="fw-bold text-success">$18.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Chicken, spinach or veggies & fetta cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Lamb Gozleme</h5>
+                      <span class="fw-bold text-success">$18.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Lamb, spinach or veggies & fetta cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Salami Gozleme</h5>
+                      <span class="fw-bold text-success">$18.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Salami, spinach or veggies & fetta cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Minced Meat Gozleme</h5>
+                      <span class="fw-bold text-success">$18.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Seasoned minced meat & cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Hot Gozleme</h5>
+                      <span class="fw-bold text-success">$18.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Mixed meat, jalapeños, chilli flakes & fetta
+                      cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Spinach & Fetta (V)</h5>
+                      <span class="fw-bold text-success">$17.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Spinach or veggies & fetta cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Fetta & Mozzarella (V)</h5>
+                      <span class="fw-bold text-success">$17.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Mixed veggies, fetta & mozzarella cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Cheese Gozleme (V)</h5>
+                      <span class="fw-bold text-success">$17.50</span>
+                    </div>
+                    <small class="text-muted">Fetta cheese & mozzarella</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Mushroom Gozleme (V)</h5>
+                      <span class="fw-bold text-success">$17.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Mushrooms, spinach or veggies & fetta cheese</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                      <h5 class="fw-bold">Potato Gozleme (V)</h5>
+                      <span class="fw-bold text-success">$17.50</span>
+                    </div>
+                    <small class="text-muted"
+                      >Potato, spinach & fetta OR veggie & fetta</small
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. SALADS, SIDES & DESSERTS -->
+          <div class="tab-pane fade" id="salads-sides">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <h5 class="fw-bold border-bottom pb-2">🥗 Warm Salads</h5>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Warm Mixed Salad</span><strong>$20.00</strong>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Warm Chicken Salad</span><strong>$19.00</strong>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Warm Lamb Salad</span><strong>$19.00</strong>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Warm Falafel Salad (V)</span><strong>$18.00</strong>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-4">
+                <h5 class="fw-bold border-bottom pb-2">
+                  🍟 Chips, Wedges & Dips
+                </h5>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Hot Chips</span><strong>Reg $6.50 / Lrg $8.50</strong>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Seasoned Wedges</span
+                    ><strong>Reg $7.50 / Lrg $9.50</strong>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Cheesy Chips</span
+                    ><strong>Reg $8.00 / Lrg $10.00</strong>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Garlic Bread</span><strong>$5.50</strong>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Garlic Dip / Hommus Dip</span
+                    ><strong>$4.50 each</strong>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-4">
+                <h5 class="fw-bold border-bottom pb-2">🍯 Turkish Desserts</h5>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Turkish Baklava</span><strong>$5.00</strong>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between">
+                    <span>Turkish Delight</span><strong>$4.00</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Order Summary Modal -->
+<div class="modal fade" id="orderModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header bg-dark text-white">
+        <h5 class="modal-title fw-bold">🥙 Your Boss Kebabs Order</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p class="small text-muted mb-3">
+          Review your items below, then tap <strong>Call to Place Order</strong> to read your order to our kitchen!
+        </p>
+        <ul class="list-group mb-3" id="cartItemsList"></ul>
+        <div class="d-flex justify-content-between align-items-center border-top pt-3">
+          <span class="fs-5 fw-bold">Estimated Total:</span>
+          <span class="fs-4 fw-bold text-success" id="modalCartTotal">$0.00</span>
+        </div>
+      </div>
+      <div class="modal-footer flex-column gap-2">
+        <a href="tel:0895064407" class="btn btn-warning text-dark fw-bold btn-lg w-100">
+          📞 Call (08) 9506 4407 to Order
+        </a>
+        <div class="d-flex w-100 gap-2">
+          <button type="button" id="copyOrderBtn" class="btn btn-outline-dark btn-sm w-50">📋 Copy Order Text</button>
+          <button type="button" id="clearCartBtn" class="btn btn-outline-danger btn-sm w-50">🗑️ Clear Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Bottom Order Bar -->
+<div id="floatingCartBar" class="fixed-bottom bg-dark text-white p-3 shadow-lg border-top border-warning d-none">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div>
+      <span class="badge bg-warning text-dark fw-bold me-2" id="cartCount">0</span>
+      <span class="fw-bold">Total: <span class="text-warning" id="cartTotal">$0.00</span></span>
+    </div>
+    <button class="btn btn-warning text-dark fw-bold" data-bs-toggle="modal" data-bs-target="#orderModal">
+      View Order & Call 📞
+    </button>
+  </div>
+</div>
+
+<!-- Item Customizer Modal (Sauces & Extras) -->
+<div class="modal fade" id="customizeModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header bg-dark text-white">
+        <h5 class="modal-title fw-bold" id="customItemTitle">Customize Item</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <h6 class="fw-bold mb-2">Choose Sauces <small class="text-muted fw-normal">(Free)</small></h6>
+        <div class="d-flex flex-wrap gap-2 mb-4" id="sauceOptions">
+          <input type="checkbox" class="btn-check" id="s-garlic" value="Garlic Sauce" autocomplete="off">
+          <label class="btn btn-outline-dark btn-sm" for="s-garlic">Garlic</label>
+
+          <input type="checkbox" class="btn-check" id="s-chili" value="Chili Sauce" autocomplete="off">
+          <label class="btn btn-outline-dark btn-sm" for="s-chili">Chili</label>
+
+          <input type="checkbox" class="btn-check" id="s-bbq" value="BBQ Sauce" autocomplete="off">
+          <label class="btn btn-outline-dark btn-sm" for="s-bbq">BBQ</label>
+
+          <input type="checkbox" class="btn-check" id="s-tomato" value="Tomato Sauce" autocomplete="off">
+          <label class="btn btn-outline-dark btn-sm" for="s-tomato">Tomato</label>
+
+          <input type="checkbox" class="btn-check" id="s-sweet" value="Sweet Chili" autocomplete="off">
+          <label class="btn btn-outline-dark btn-sm" for="s-sweet">Sweet Chili</label>
+
+          <input type="checkbox" class="btn-check" id="s-hommus" value="Hommus" autocomplete="off">
+          <label class="btn btn-outline-dark btn-sm" for="s-hommus">Hommus</label>
+        </div>
+
+        <h6 class="fw-bold mb-2">Add Extras</h6>
+        <div class="list-group" id="extraOptions">
+          <label class="list-group-item d-flex justify-content-between align-items-center">
+            <span><input class="form-check-input me-2" type="checkbox" value="Cheese" data-price="2.00"> Cheese</span>
+            <span class="badge bg-secondary">+$2.00</span>
+          </label>
+          <label class="list-group-item d-flex justify-content-between align-items-center">
+            <span><input class="form-check-input me-2" type="checkbox" value="Fetta" data-price="2.00"> Fetta Cheese</span>
+            <span class="badge bg-secondary">+$2.00</span>
+          </label>
+          <label class="list-group-item d-flex justify-content-between align-items-center">
+            <span><input class="form-check-input me-2" type="checkbox" value="Egg" data-price="2.00"> Egg</span>
+            <span class="badge bg-secondary">+$2.00</span>
+          </label>
+          <label class="list-group-item d-flex justify-content-between align-items-center">
+            <span><input class="form-check-input me-2" type="checkbox" value="Jalapeños" data-price="2.00"> Jalapeños</span>
+            <span class="badge bg-secondary">+$2.00</span>
+          </label>
+          <label class="list-group-item d-flex justify-content-between align-items-center">
+            <span><input class="form-check-input me-2" type="checkbox" value="Tabouli" data-price="2.00"> Tabouli</span>
+            <span class="badge bg-secondary">+$2.00</span>
+          </label>
+          <label class="list-group-item d-flex justify-content-between align-items-center">
+            <span><input class="form-check-input me-2" type="checkbox" value="Olives" data-price="2.00"> Olives</span>
+            <span class="badge bg-secondary">+$2.00</span>
+          </label>
+          <label class="list-group-item d-flex justify-content-between align-items-center">
+            <span><input class="form-check-input me-2" type="checkbox" value="The Lot (Egg & Cheese)" data-price="4.00"> The Lot (Egg & Cheese)</span>
+            <span class="badge bg-secondary">+$4.00</span>
+          </label>
+          <label class="list-group-item d-flex justify-content-between align-items-center">
+            <span><input class="form-check-input me-2" type="checkbox" value="Extra Meat/Chicken/Salami" data-price="4.00"> Extra Meat / Chicken / Salami</span>
+            <span class="badge bg-secondary">+$4.00</span>
+          </label>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="confirmCustomBtn" class="btn btn-warning text-dark fw-bold btn-lg w-100">
+          Add to Order • $0.00
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+      <div class="container">
+        <p class="fw-bold text-warning mb-1">BOSS KEBABS — BUTLER CENTRAL  &copy; <script>document.write(new Date().getFullYear())</script></p>
+        <p class="text-secondary x-small mt-2" style="font-size: 0.75rem;">
+           Perth, Western Australia
+        </p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const navLinks = document.querySelectorAll('#navbarNav .nav-link, #navbarNav .btn');
+    const menuCollapse = document.getElementById('navbarNav');
+
+    navLinks.forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        if (menuCollapse.classList.contains('show')) {
+          const targetId = this.getAttribute('href');
+          const bsCollapse = bootstrap.Collapse.getOrCreateInstance(menuCollapse);
+
+          // If it's an on-page section link (like #deals), wait for the menu to close before scrolling
+          if (targetId && targetId.startsWith('#') && targetId.length > 1) {
+            e.preventDefault();
+            menuCollapse.addEventListener('hidden.bs.collapse', function () {
+              const targetElement = document.querySelector(targetId);
+              if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth' });
+              }
+            }, { once: true });
+          }
+
+          bsCollapse.hide();
+        }
+      });
+    });
+  });
+</script>
+    <script>
+  // 1. Register Service Worker for Offline App Mode
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(err => console.log('SW error:', err));
+    });
+  }
+
+  // 3. Interactive Order Builder & Customizer
+  document.addEventListener("DOMContentLoaded", function () {
+    let cart = [];
+    let pendingItem = { name: '', basePrice: 0 };
+
+    const customizeModalEl = document.getElementById('customizeModal');
+    const customizeModal = new bootstrap.Modal(customizeModalEl);
+    const confirmCustomBtn = document.getElementById('confirmCustomBtn');
+
+    function updateCustomModalPrice() {
+      let extraTotal = 0;
+      document.querySelectorAll('#extraOptions input:checked').forEach(cb => {
+        extraTotal += parseFloat(cb.dataset.price);
+      });
+      const finalPrice = pendingItem.basePrice + extraTotal;
+      confirmCustomBtn.textContent = `Add to Order • $${finalPrice.toFixed(2)}`;
+    }
+
+    document.querySelectorAll('#extraOptions input').forEach(cb => {
+      cb.addEventListener('change', updateCustomModalPrice);
+    });
+
+    window.openCustomizer = function(name, basePrice) {
+      pendingItem = { name, basePrice: parseFloat(basePrice) };
+      document.getElementById('customItemTitle').textContent = name;
+      // Reset previous selections
+      document.querySelectorAll('#sauceOptions input, #extraOptions input').forEach(cb => cb.checked = false);
+      updateCustomModalPrice();
+      customizeModal.show();
+    };
+
+    confirmCustomBtn.addEventListener('click', () => {
+      const sauces = Array.from(document.querySelectorAll('#sauceOptions input:checked')).map(cb => cb.value);
+      const extras = [];
+      let extraCost = 0;
+
+      document.querySelectorAll('#extraOptions input:checked').forEach(cb => {
+        extras.push(cb.value);
+        extraCost += parseFloat(cb.dataset.price);
+      });
+
+      const details = [...sauces, ...extras].join(', ');
+      const fullName = details ? `${pendingItem.name} (${details})` : pendingItem.name;
+      const finalPrice = pendingItem.basePrice + extraCost;
+
+      addToCart(fullName, finalPrice, null);
+      customizeModal.hide();
+    });
+
+    function updateCartUI() {
+      const floatingBar = document.getElementById('floatingCartBar');
+      const countEl = document.getElementById('cartCount');
+      const totalEl = document.getElementById('cartTotal');
+      const modalTotalEl = document.getElementById('modalCartTotal');
+      const listEl = document.getElementById('cartItemsList');
+
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+      if (totalQty > 0) {
+        floatingBar.classList.remove('d-none');
+        document.body.style.paddingBottom = '80px';
+      } else {
+        floatingBar.classList.add('d-none');
+        document.body.style.paddingBottom = '0px';
+      }
+
+      countEl.textContent = `${totalQty} ${totalQty === 1 ? 'item' : 'items'}`;
+      totalEl.textContent = `$${totalPrice.toFixed(2)}`;
+      modalTotalEl.textContent = `$${totalPrice.toFixed(2)}`;
+
+      listEl.innerHTML = '';
+      cart.forEach((item, index) => {
+        const li = document.createElement('li');
+        li.className = 'list-group-item d-flex justify-content-between align-items-center';
+        li.innerHTML = `
+          <div class="pe-2">
+            <div class="fw-bold small">${item.name}</div>
+            <small class="text-muted">$${item.price.toFixed(2)} each</small>
+          </div>
+          <div class="d-flex align-items-center gap-2">
+            <button class="btn btn-sm btn-outline-secondary fw-bold" onclick="changeQty(${index}, -1)">-</button>
+            <span class="fw-bold">${item.qty}</span>
+            <button class="btn btn-sm btn-outline-secondary fw-bold" onclick="changeQty(${index}, 1)">+</button>
+          </div>
+        `;
+        listEl.appendChild(li);
+      });
+    }
+
+    window.addToCart = function(name, price, btnElement) {
+      const existing = cart.find(i => i.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ name, price: parseFloat(price), qty: 1 });
+      }
+      updateCartUI();
+
+      if (btnElement) {
+        const origText = btnElement.innerHTML;
+        btnElement.innerHTML = '✓ Added';
+        btnElement.classList.replace('btn-outline-dark', 'btn-success');
+        btnElement.classList.replace('btn-warning', 'btn-success');
+        setTimeout(() => {
+          btnElement.innerHTML = origText;
+          btnElement.classList.remove('btn-success');
+          btnElement.classList.add(origText.includes('Deal') ? 'btn-warning' : 'btn-outline-dark');
+        }, 700);
+      }
+    };
+
+    window.changeQty = function(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) cart.splice(index, 1);
+      updateCartUI();
+    };
+
+    document.getElementById('clearCartBtn').addEventListener('click', () => {
+      cart = [];
+      updateCartUI();
+    });
+
+    document.getElementById('copyOrderBtn').addEventListener('click', function() {
+      const lines = cart.map(i => `${i.qty}x ${i.name} - $${(i.price * i.qty).toFixed(2)}`);
+      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const text = `Boss Kebabs Order:\n${lines.join('\n')}\nTotal: $${total.toFixed(2)}`;
+      navigator.clipboard.writeText(text);
+      this.textContent = '✓ Copied!';
+      setTimeout(() => this.textContent = '📋 Copy Order Text', 1500);
+    });
+
+    // Attach buttons to Menu Cards & Deals
+    const customizableTabs = ['kebabs', 'meatbox', 'meals', 'gozleme'];
+
+    document.querySelectorAll('#menu .card-body, #deals .rounded').forEach(box => {
+      const titleEl = box.querySelector('h5');
+      if (!titleEl) return;
+      const name = titleEl.textContent.trim();
+      const text = box.textContent;
+      const tabPane = box.closest('.tab-pane');
+      const isCustomizable = tabPane && customizableTabs.includes(tabPane.id);
+
+      const regMatch = text.match(/Reg(?:ular)?\s*\$(\d+\.\d{2})/i);
+      const lrgMatch = text.match(/L(?:a)?rg(?:e)?\s*\$(\d+\.\d{2})/i);
+      const singleMatch = text.match(/\$(\d+\.\d{2})/);
+
+      const btnWrap = document.createElement('div');
+      btnWrap.className = 'mt-2 pt-2 border-top d-flex gap-2 flex-wrap';
+
+      if (regMatch && lrgMatch) {
+        const fn = isCustomizable ? 'openCustomizer' : 'addToCart';
+        btnWrap.innerHTML = `
+          <button class="btn btn-sm btn-outline-dark fw-bold flex-fill" onclick="${fn}('${name} (Regular)', ${regMatch[1]}, this)">+ Reg $${regMatch[1]}</button>
+          <button class="btn btn-sm btn-outline-dark fw-bold flex-fill" onclick="${fn}('${name} (Large)', ${lrgMatch[1]}, this)">+ Lrg $${lrgMatch[1]}</button>
+        `;
+        box.appendChild(btnWrap);
+      } else if (singleMatch) {
+        const isDark = box.classList.contains('bg-dark');
+        const btnStyle = isDark ? 'btn-warning text-dark' : 'btn-outline-dark';
+        const fn = isCustomizable ? 'openCustomizer' : 'addToCart';
+        const label = isDark ? '+ Add Deal' : (isCustomizable ? `Customize & Add ($${singleMatch[1]})` : `+ Add ($${singleMatch[1]})`);
+        btnWrap.innerHTML = `
+          <button class="btn btn-sm ${btnStyle} fw-bold w-100" onclick="${fn}('${name}', ${singleMatch[1]}, this)">${label}</button>
+        `;
+        box.appendChild(btnWrap);
+      }
+    });
+
+    // Attach "+ Add" buttons to Salads, Sides & Desserts
+    document.querySelectorAll('#salads-sides .list-group-item').forEach(li => {
+      const name = li.querySelector('span').textContent.trim();
+      const text = li.querySelector('strong').textContent;
+      const regMatch = text.match(/Reg\s*\$(\d+\.\d{2})/i);
+      const lrgMatch = text.match(/Lrg\s*\$(\d+\.\d{2})/i);
+      const singleMatch = text.match(/\$(\d+\.\d{2})/);
+
+      const wrap = document.createElement('div');
+      wrap.className = 'ms-2 d-flex gap-1';
+      if (regMatch && lrgMatch) {
+        wrap.innerHTML = `
+          <button class="btn btn-sm btn-outline-dark py-0 px-2" onclick="addToCart('${name} (Reg)', ${regMatch[1]}, this)">+Reg</button>
+          <button class="btn btn-sm btn-outline-dark py-0 px-2" onclick="addToCart('${name} (Lrg)', ${lrgMatch[1]}, this)">+Lrg</button>
+        `;
+        li.appendChild(wrap);
+      } else if (singleMatch) {
+        wrap.innerHTML = `
+          <button class="btn btn-sm btn-outline-dark py-0 px-2" onclick="addToCart('${name}', ${singleMatch[1]}, this)">+Add</button>
+        `;
+        li.appendChild(wrap);
+      }
+    });
+  });
+</script>
+
+  </body>
+</html>

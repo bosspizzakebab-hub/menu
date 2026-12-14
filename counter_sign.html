@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boss Kebabs — Printable Counter Sign</title>
+    <style>
+        body {
+        background-color: #f4f4f4;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+      .poster-sheet {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 20px auto;
+        background: #212529;
+        color: #ffffff;
+        border: 10px solid #ffc107;
+        border-radius: 20px;
+        padding: 40px 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      }
+      .qr-box {
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 24px;
+        display: inline-block;
+        border: 6px solid #ffc107;
+      }
+      @media print {
+        body {
+          background: none;
+          margin: 0;
+        }
+        .no-print {
+          display: none !important;
+        }
+        .poster-sheet {
+          margin: 0;
+          width: 100%;
+          height: 100vh;
+          box-shadow: none;
+          border-radius: 0;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+            <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- Print Control Bar (Hidden when printed) -->
+    <div class="container text-center my-3 no-print">
+      <button onclick="window.print()" class="btn btn-warning btn-lg fw-bold shadow">
+        🖨️ Print Counter Poster (A4)
+      </button>
+      <p class="small text-muted mt-2">
+        Tip: Enable "Background graphics" in your browser print settings for the dark & gold theme.
+      </p>
+    </div>
+
+    <!-- A4 Printable Poster -->
+    <div class="poster-sheet">
+      <div>
+        <span class="badge bg-warning text-dark fs-5 px-4 py-2 fw-bold mb-3">
+          SKIP THE QUEUE • ORDER AHEAD
+        </span>
+        <h1 class="display-3 fw-bold text-uppercase text-warning mb-2">
+          🥙 Boss Kebabs
+        </h1>
+        <p class="fs-4 text-light mb-0">
+          Freshly Carved Kebabs • Loaded Meatboxes • Pizza • Pide • Gozleme
+        </p>
+      </div>
+
+      <div class="my-4">
+        <div class="qr-box">
+          <img id="qrImage" src="boss_kebabs_qr.png" alt="Scan to Open Boss Kebabs App" width="280" height="280" />
+        </div>
+        <h2 class="fw-bold mt-4 mb-1">📱 Scan to Open Our Menu App</h2>
+        <p class="fs-5 text-warning mb-0">Build your order & tap to call in seconds!</p>
+      </div>
+
+      <div class="bg-dark border border-warning rounded-4 p-3 mx-auto" style="max-width: 520px;">
+        <h5 class="fw-bold text-warning mb-2">📲 Save App to Your Phone:</h5>
+        <p class="mb-1 small">
+          <strong>iPhone (Safari):</strong> Tap <strong>Share</strong> (square with arrow) →
+          <strong>"Add to Home Screen"</strong>
+        </p>
+        <p class="mb-0 small">
+          <strong>Android (Chrome):</strong> Tap <strong>Menu (⋮)</strong> →
+          <strong>"Install App"</strong>
+        </p>
+      </div>
+
+      <div class="pt-3 border-top border-secondary">
+        <p class="fs-4 fw-bold mb-1">
+          📞 Phone Orders: <span class="text-warning">(08) 9506 4407</span>
+        </p>
+        <p class="mb-0 text-light">Shop T20/91 Exmouth Dr, Butler Central WA 6036</p>
+      </div>
+    </div>
+
+  </body>
+</html>
